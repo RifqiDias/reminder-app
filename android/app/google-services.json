@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "732450915372",
+    "project_id": "reminder-app-coding-test",
+    "storage_bucket": "reminder-app-coding-test.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:732450915372:android:7dc3b11e586161780a7d89",
+        "android_client_info": {
+          "package_name": "com.example.reminderapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0DeHpOSnAVoBMdvX266TlbVXv8xE11xc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
